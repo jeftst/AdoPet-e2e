@@ -1,0 +1,39 @@
+{
+    "usuarios": [
+      {
+        "name": "Jefferson Teste",
+        "email": "jef.teste1@teste.com.br",
+        "password": "Teste123"
+      },
+      {
+        "name": "Peter Jason Quill",
+        "email": "peter.quill@jmail.com.br",
+        "password": "Senha12345"
+      },
+      {
+        "name": "Gamora Zen Whoberi Ben Titan",
+        "email": "gamora@jmail.com",
+        "password": "Senha123456"
+      },
+      {
+        "name": "Rocket Raccoon",
+        "email": "rocket.raccoon@jmail.com",
+        "password": "Senha1234567"
+      },
+      {
+        "name": "Groot",
+        "email": "groot@jmail.com.br",
+        "password": "Senha12345678"
+      },
+      {
+        "name": "Drax",
+        "email": "drax@jmail.com",
+        "password": "Senha123456789"
+      },
+      {
+        "name": "Yondu Udonta",
+        "email": "youndu@jmail.com.br",
+        "password": "Senha1234567890"
+      }
+    ]
+  }
